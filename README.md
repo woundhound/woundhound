@@ -8,7 +8,7 @@ hi I'm too lazy to make a strawpage . boundary stuff:
 
 - my only hard DNI is radfems / gender critical people / TERFs whatever .. I've seen a few too many of them on Pony Town and I cannot fathom why
 
-in terms of interests I like Umineko (only just started answer arcs tho) and Hundred Line and adjacent things idk :]
+in terms of interests I like Umineko (only just started answer arcs tho) and Hundred Line and Disco Elysium and Deltarune and adjacent things idk :]
 
 <!--
 **woundhound/woundhound** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
